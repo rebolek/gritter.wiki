@@ -38,4 +38,4 @@ To query downloaded data, open fresh Red console session, `do %stats.red` and th
 
 ## qobom
 
-`qobom` (query over block of maps) is simple query message that can be used
+`qobom` (query over block of maps) is simple query message that can be used to get different statistics about messages. See [QOBOM description](https://github.com/rebolek/gritter/wiki/QOBOM---Query-over-block-of-maps).
