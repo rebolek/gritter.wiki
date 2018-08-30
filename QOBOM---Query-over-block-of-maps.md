@@ -29,8 +29,6 @@ List of keys must be followed by one or more conditions that must fulfilled to k
 
 Multiple conditions can be chained together with `and` and `or` keywords.
 
-> NOTE: `OR` keyword is not implemented yet.
-
 ### COUNTING
 
 Because the aim of **QOBOM** is statistic, counting is very important part of the dialect. We can for example filter messages for authors who posted in last hour. Result block may look like this:
