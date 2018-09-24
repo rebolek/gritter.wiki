@@ -2,7 +2,7 @@
 
 ## DIALECT
 
-**QOBOM** dialect currently consists of tw basic parts that can be combined together to get statistics. First part is *filtering* and second optional part is *counting*.
+**QOBOM** dialect currently consists of two basic parts that can be combined together to get statistics. First part is *filtering* and second optional part is *counting*.
 
 ### FILTERING
 
@@ -17,7 +17,7 @@ Only key's value is kept by default, this can be changed with `as map` modifier:
 * `keep` `<key(s)>` - store only value(s)
 * `keep` `<key(s)>` `as map` - store as map (key/value pairs)
 
-List of keys must be followed by one or more conditions that must fulfilled to keep the data. Conditions are preceded by `where` keyword.Various conditions are possible:
+List of keys must be followed by one or more conditions that must be fulfilled to keep the data. Conditions are preceded by `where` keyword.Various conditions are possible:
 
 * `where` `<key>` is `<value>` - value of `<key>` must be same as `<value>`
 * `where` `<key>` `<condition>` `<value>` - `<condition>` can be: `>`, `<`, `>=`, `<=`, `=`
@@ -25,7 +25,7 @@ List of keys must be followed by one or more conditions that must fulfilled to k
 * `where` `<key>` `contains` `<value>` - value of `<key>` must contain `<value>`
 * `where` `<key>` `matches` `<parse rule>` - value of `<key>` must match given parse rule
 
-<value> can be `paren!` also, in that case it'đ treated as Red expression and evaluated first. See examples bellow.
+<value> can be `paren!` also, in that case it's treated as Red expression and evaluated first. See examples bellow.
 
 Multiple conditions can be chained together with `and` and `or` keywords.
 
@@ -91,4 +91,4 @@ Returns block of maps with messages.
 
 `keep * as map where 'sent > (now - 24:00:00) count by 'author (length? text)`
 
-More examples will be added as the dialect will be expanded
+More examples will be added as the dialect will be expanded.
